@@ -2,20 +2,15 @@
   "name": "dynamo-dictionary",
   "version": "0.2.0",
   "private": true,
-  "devDependencies": {
-    "react-scripts": "^4.0.3"
-  },
   "dependencies": {
     "@material-ui/core": "^4.12.1",
     "@material-ui/icons": "^4.11.2",
-    "axios": "^1.6.5",
+    "axios": "^1.22.0",
     "classnames": "^2.2.5",
     "d3": "^7.2.1",
-    "eslint-config-react-app": "^6.0.0",
     "jquery": "^3.6.0",
     "js-search": "^1.4.2",
-    "lodash": "^4.17.21",
-    "path": "^0.12.7",
+    "lodash": "^4.18.1",
     "prop-types": "^15.7.2",
     "react": "^16.14.0",
     "react-dom": "^16.14.0",
@@ -30,26 +25,22 @@
     "redux-thunk": "^2.2.0"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
     "predeploy": "npm run build"
   },
   "homepage": "https://dictionary.dynamobim.com/",
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
   "engines": {
-    "node": ">=12",
-    "npm": ">=6"
+    "node": "^20.19.0 || >=22.12.0",
+    "npm": ">=10"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  },
+  "overrides": {
+    "immutable": "^3.8.4"
   }
 }

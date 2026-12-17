@@ -4,7 +4,7 @@ Live version here: https://dictionary.dynamobim.com
 
 ## Installation
 
-- Node.js version 12 is required. [Download the installer here](https://nodejs.org) (or use [nvm](https://github.com/nvm-sh/nvm).)
+- Node.js 20.19+ or 22.12+ is required. [Download the installer here](https://nodejs.org) (or use [nvm](https://github.com/nvm-sh/nvm).)
 - Run `npm install` from the command line in the project root directory.
 - Note that the `project-lock.json` file has URLs that point to an Autodesk internal NPM mirror.  If you do not have access to that mirror, you will need to delete the `package-lock.json` before `npm install` will succeed.
 
