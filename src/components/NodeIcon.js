@@ -1,6 +1,6 @@
 import React from "react";
 import { Link } from "react-router";
-import path from "path";
+import joinPath from "../util/joinPath";
 
 import { lineageToRoute } from "../util/lineageRouter";
 
@@ -21,7 +21,7 @@ function NodeIcon(props) {
           backgroundColor: "rgb(34,34,34)",
           marginRight: "10px"
         }}
-        src={path.join("images", props.node.SmallIcon)}
+        src={joinPath("images", props.node.SmallIcon)}
       />
     </Link>
   );

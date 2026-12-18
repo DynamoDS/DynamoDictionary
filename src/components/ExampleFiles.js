@@ -1,5 +1,5 @@
 import React from 'react';
-import path from 'path';
+import joinPath from '../util/joinPath';
 
 import ModeModal from './ModeModal';
 import ExampleFileLightbox from './ExampleFile_Lightbox';
@@ -72,7 +72,7 @@ class ExampleFiles extends React.Component {
 
       im = { name, 'data': reader.result, 'og': im.og || im, 'type': 'image', 'original': imProp.original || imProp };
       const node = this.props.node;
-      im.og = `./${path.join('data', 'EXAMPLES', node.Categories.join('/'), node.Group, 'img', `${name}`)}`
+      im.og = `./${joinPath('data', 'EXAMPLES', node.Categories.join('/'), node.Group, 'img', `${name}`)}`
       this.props.node.imageFile[this.state.index] = im;
       this.props.node.overrides = true;
       this.setState({ modeImg: true })
@@ -141,14 +141,14 @@ class ExampleFiles extends React.Component {
 
       const file_name_path = file_name.split(".").length === 1 ? file_name.split('.')[0] + ".jpg" : file_name; //if extension keep extension, else add jpeg
 
-      let imagePath = subnode.imageFile[i].data || `./${path.join('data', 'EXAMPLES', subnode.Categories.join('/'), subnode.Group, 'img', `${file_name_path}`)}`
+      let imagePath = subnode.imageFile[i].data || `./${joinPath('data', 'EXAMPLES', subnode.Categories.join('/'), subnode.Group, 'img', `${file_name_path}`)}`
       return imagePath;
     }
 
     function _dyn(subnode, i) {
       const file_name = typeof (subnode.dynFile[i]) === 'object' ? subnode.dynFile[i].original : subnode.dynFile[i];
       const file_name_path = file_name.split(".").length === 1 ? file_name.split('.')[0] + ".dyn" : file_name; //if extension keep extension, else add jpeg
-      let dynPath = subnode.dynFile[i].og || `./${path.join('data', 'EXAMPLES', subnode.Categories.join('/'), subnode.Group, 'dyn', `${file_name_path}`)}`
+      let dynPath = subnode.dynFile[i].og || `./${joinPath('data', 'EXAMPLES', subnode.Categories.join('/'), subnode.Group, 'dyn', `${file_name_path}`)}`
       return dynPath.toString();
     }
   }
